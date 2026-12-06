@@ -1,33 +1,5 @@
 [
  {
-  "at": "2026-11-05T09:35:09+00:00",
-  "lookback_days": 3,
-  "sources": {
-   "arxiv-rss": {
-    "enabled": true,
-    "ok": true,
-    "fetched": 188
-   },
-   "openalex": {
-    "enabled": true,
-    "ok": false,
-    "error": "HTTPError: HTTP Error 429: Too Many Requests"
-   },
-   "arxiv-api": {
-    "enabled": false
-   }
-  },
-  "enabled_sources": [
-   "arxiv-rss",
-   "openalex"
-  ],
-  "ok_sources": [
-   "arxiv-rss"
-  ],
-  "result": "ok",
-  "candidates": 3
- },
- {
   "at": "2026-11-06T09:28:48+00:00",
   "lookback_days": 3,
   "sources": {
@@ -846,6 +818,35 @@
     "enabled": true,
     "ok": true,
     "fetched": 24
+   },
+   "arxiv-api": {
+    "enabled": false
+   }
+  },
+  "enabled_sources": [
+   "arxiv-rss",
+   "openalex"
+  ],
+  "ok_sources": [
+   "arxiv-rss",
+   "openalex"
+  ],
+  "result": "ok",
+  "candidates": 2
+ },
+ {
+  "at": "2026-12-06T10:30:18+00:00",
+  "lookback_days": 3,
+  "sources": {
+   "arxiv-rss": {
+    "enabled": true,
+    "ok": true,
+    "fetched": 0
+   },
+   "openalex": {
+    "enabled": true,
+    "ok": true,
+    "fetched": 18
    },
    "arxiv-api": {
     "enabled": false
