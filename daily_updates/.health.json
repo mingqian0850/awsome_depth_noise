@@ -1,34 +1,5 @@
 [
  {
-  "at": "2026-12-01T19:28:23+00:00",
-  "lookback_days": 3,
-  "sources": {
-   "arxiv-rss": {
-    "enabled": true,
-    "ok": true,
-    "fetched": 728
-   },
-   "openalex": {
-    "enabled": true,
-    "ok": true,
-    "fetched": 11
-   },
-   "arxiv-api": {
-    "enabled": false
-   }
-  },
-  "enabled_sources": [
-   "arxiv-rss",
-   "openalex"
-  ],
-  "ok_sources": [
-   "arxiv-rss",
-   "openalex"
-  ],
-  "result": "ok",
-  "candidates": 10
- },
- {
   "at": "2026-12-03T00:37:32+00:00",
   "lookback_days": 3,
   "sources": {
@@ -863,5 +834,34 @@
   ],
   "result": "ok",
   "candidates": 9
+ },
+ {
+  "at": "2027-01-01T09:53:19+00:00",
+  "lookback_days": 3,
+  "sources": {
+   "arxiv-rss": {
+    "enabled": true,
+    "ok": true,
+    "fetched": 207
+   },
+   "openalex": {
+    "enabled": true,
+    "ok": true,
+    "fetched": 20
+   },
+   "arxiv-api": {
+    "enabled": false
+   }
+  },
+  "enabled_sources": [
+   "arxiv-rss",
+   "openalex"
+  ],
+  "ok_sources": [
+   "arxiv-rss",
+   "openalex"
+  ],
+  "result": "ok",
+  "candidates": 3
  }
 ]
